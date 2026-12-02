@@ -2,18 +2,19 @@
     color: rgb(0,249,255);
 }
 
-@media only screen and (max-width: 1024px) {
+
+@media (max-width: 1024px) {
   #title{
     text-align: center;
   }
-}
+}/*Added in Lab 10 at request of instrcutions*/
 
-@media only screen and (min-width: 1200px) {
+
+@media (min-width: 1200px) {
   #title{
     text-align: left;
   }
-}
-
+}/*Added in Lab 10 at request of instrcutions*/
 
 nav {
     background-color: #FFFFFF;
@@ -48,7 +49,6 @@ p{
 }/*Added in Lab 10 at request of instrcutions*/
 
 
-
 /*
 Code for the index page
 */
@@ -60,7 +60,11 @@ h2 {
 #first_pic{
     width: 50%;
     height: 50%;
-   
+}
+
+#first_pic:hover{
+    width: 50%;
+    height: 50%;
 }
 
 #second_pic{
@@ -71,8 +75,12 @@ h2 {
     font-size: 2.5rem;/*Added in Lab 10 at request of instrcutions*/
     display: flex;/*Added in Lab 10 at request of instrcutions*/
     flex-wrap: wrap;/*Added in Lab 10 at request of instrcutions*/
+    transition: color 4s ease-out 0.2s;
 }
 
+.art_text:hover{
+    color:orangered;
+}
 
 /*
 Code for the about page
